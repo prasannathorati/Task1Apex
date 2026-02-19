@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fashion Fusion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="logo">Fashion Fusion</h1>
+    <nav>
+        <button onclick="showSection('home')" class="active">Home</button>
+        <button onclick="showSection('collections')">Collections</button>
+        <button onclick="showSection('about')">About</button>
+        <button onclick="showSection('contact')">Contact</button>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- HOME -->
+    <section id="home" class="section active home-bg">
+        <div class="hero">
+            <h2>Discover Your Style</h2>
+            <p>Men • Women • Accessories</p>
+            <button>Shop Now</button>
+        </div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section id="collections" class="section collections-bg">
+        <h2>Our Collections</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1520975661595-6453be3f7070?auto=format&fit=crop&w=500&q=80">
+                <h3>Men Fashion</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=500&q=80">
+                <h3>Women Fashion</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=500&q=80">
+                <h3>Accessories</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-bg">
+        <h2>About Us</h2>
+        <p>
+            Fashion Fusion is a modern fashion brand offering premium
+            collections designed to enhance confidence and style.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-bg">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <button onclick="alert('Message Sent Successfully!')">Send</button>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: #0f0f0f;
+    color: #fff;
+}
+
+/* HEADER */
+header {
+    height: 70px;
+    background: linear-gradient(to right, #000, #1a1a1a);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: #fff;
+    margin-left: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+nav button.active,
+nav button:hover {
+    color: #f39c12;
+}
+
+/* CONTAINER */
+.container {
+    height: calc(100vh - 70px);
+}
+
+/* SECTIONS */
+.section {
+    display: none;
+    height: 100%;
+    padding: 40px;
+    text-align: center;
+}
+
+.section.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BACKGROUND COLORS */
+.home-bg {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.collections-bg {
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+    color: #000;
+}
+
+.about-bg {
+    background: linear-gradient(135deg, #41295a, #2F0743);
+}
+
+.contact-bg {
+    background: linear-gradient(135deg, #232526, #414345);
+}
+
+/* HERO */
+.hero {
+    background: rgba(0,0,0,0.6);
+    padding: 70px;
+    border-radius: 12px;
+}
+
+.hero button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #f39c12;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* COLLECTIONS */
+.cards {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #fff;
+    width: 220px;
+    border-radius: 12px;
+    padding-bottom: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.card h3 {
+    margin-top: 10px;
+}
+
+/* INPUT */
+input {
+    margin: 10px;
+    padding: 10px;
+    width: 260px;
+    border-radius: 6px;
+    border: none;
+}
